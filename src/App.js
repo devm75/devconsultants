@@ -1,23 +1,22 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+      <header className="header">
+        <h1 className="logo">Dev Consultants</h1>
+        <p className="tagline">Frontend development services dedicated to ARTDAI</p>
       </header>
+      <main className="main">
+        <p className="intro">
+          We provide <strong>frontend</strong> technology solutions and development services exclusively for <strong>ARTDAI</strong>, supporting their web applications and user interfaces across the United States.
+        </p>
+      </main>
+      <footer className="footer">
+        <span>Dev Consultants</span>
+        <span className="separator">·</span>
+        <span>Frontend partner to ARTDAI</span>
+      </footer>
     </div>
   );
 }

@@ -1,38 +1,63 @@
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background: #0f1419;
+  color: #e6edf3;
+}
+
+.header {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(230, 237, 243, 0.08);
+}
+
+.logo {
+  margin: 0;
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.tagline {
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #8b949e;
+}
+
+.main {
+  flex: 1;
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 2rem 1.5rem;
 }
 
-.App-link {
-  color: #61dafb;
+.intro {
+  max-width: 32ch;
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: #c9d1d9;
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.intro strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.footer {
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #8b949e;
+  border-top: 1px solid rgba(230, 237, 243, 0.08);
+}
+
+.separator {
+  margin: 0 0.5rem;
+  opacity: 0.6;
 }
