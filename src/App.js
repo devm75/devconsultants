@@ -16,6 +16,9 @@ function App() {
         <span>Dev Consultants</span>
         <span className="separator">·</span>
         <span>Frontend partner to ARTDAI</span>
+        <address className="footer-address">
+          Prop: Mohan Dev, VPO Miani, Ward No. 2, Hoshiarpur, Punjab 144202
+        </address>
       </footer>
     </div>
   );

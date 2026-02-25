@@ -61,3 +61,11 @@
   margin: 0 0.5rem;
   opacity: 0.6;
 }
+
+.footer-address {
+  display: block;
+  margin: 0.75rem 0 0;
+  font-style: normal;
+  font-size: 0.8125rem;
+  color: #6e7681;
+}
