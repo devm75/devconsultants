@@ -69,3 +69,12 @@
   font-size: 0.8125rem;
   color: #6e7681;
 }
+
+.link-artdai {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.link-artdai:hover {
+  text-decoration: underline;
+}
