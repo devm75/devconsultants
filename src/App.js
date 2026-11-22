@@ -1,25 +1,54 @@
+import React, { useEffect, useState } from 'react';
 import './App.css';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import About from './components/About';
+import Strengths from './components/Strengths';
+import Services from './components/Services';
+import Work from './components/Work';
+import Skills from './components/Skills';
+import Process from './components/Process';
+import Testimonials from './components/Testimonials';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
+import Icon from './components/Icon';
+import { useReveal } from './hooks/useReveal';
 
 function App() {
+  useReveal();
+  const [showTop, setShowTop] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShowTop(document.documentElement.scrollTop > 500);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
   return (
     <div className="App">
-      <header className="header">
-        <h1 className="logo">Dev Consultants</h1>
-        <p className="tagline">Frontend development services dedicated to <a href="https://www.artd.ai/" target="_blank" rel="noopener noreferrer" className="link-artdai">ARTDAI</a></p>
-      </header>
-      <main className="main">
-        <p className="intro">
-          We provide <strong>frontend</strong> technology solutions and development services  for <strong><a href="https://www.artd.ai/" target="_blank" rel="noopener noreferrer" className="link-artdai">ARTDAI</a></strong>, supporting their web applications and user interfaces across the United States.
-        </p>
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Strengths />
+        <Services />
+        <Work />
+        <Skills />
+        <Process />
+        <Testimonials />
+        <Contact />
       </main>
-      <footer className="footer">
-        <span>Dev Consultants</span>
-        <span className="separator">·</span>
-        <span>Frontend services Provider to <a href="https://www.artd.ai/" target="_blank" rel="noopener noreferrer" className="link-artdai">ARTDAI</a></span>
-        <address className="footer-address">
-          Prop: Mohan Dev, VPO Miani, Ward No. 2, Hoshiarpur, Punjab 144202
-        </address>
-      </footer>
+      <Footer />
+
+      <button
+        type="button"
+        className={`back-to-top ${showTop ? 'back-to-top--visible' : ''}`}
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        aria-label="Back to top"
+      >
+        <Icon name="arrowUp" size={19} />
+      </button>
     </div>
   );
 }

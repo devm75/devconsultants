@@ -1,70 +1,105 @@
-# Getting Started with Create React App
+# Dev Consultants — Company Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive website for **Dev Consultants**, an independent technology
+consultancy. Built with React (Create React App) and plain CSS — no external UI
+or icon libraries required.
 
-## Available Scripts
+> This is the **company** site. Your personal portfolio is a separate project.
 
-In the project directory, you can run:
+## Run locally
 
-### `npm start`
+```bash
+npm install
+npm start
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Open http://localhost:3000.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+npm run build   # production bundle in /build
+npm test        # run tests
+```
 
-### `npm test`
+## Customize everything from one file
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Almost all visible content lives in **`src/data/siteData.js`**:
 
-### `npm run build`
+| What you want to change | Edit this export |
+| --- | --- |
+| Company name, intro, email, address, social links | `company` |
+| Animated typing words in the hero | `company.roles` |
+| About Us text and bullet points | `about` |
+| Why-work-with-us differentiators | `strengths` |
+| Numbers in the stats row | `stats` |
+| Service cards | `services` |
+| **Engagements / case studies** | `engagements` |
+| Tech marquee and skill groups | `marqueeItems`, `skillGroups` |
+| "How we work" steps | `processSteps` |
+| Client testimonials | `testimonials` |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Adding an engagement / case study
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Append an object to the `engagements` array in `src/data/siteData.js`:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```js
+{
+  title: 'Client Project',
+  category: 'Web App · Dashboard',
+  description: 'The problem, what we built, and the result.',
+  tags: ['React', 'Node.js', 'CSS'],
+  year: '2026',
+  accent: 'violet',        // violet | cyan | pink | amber | emerald | blue
+  icon: 'layers',          // any icon name from src/components/Icon.jsx
+  link: 'https://example.com',
+  repo: 'https://github.com/you/repo', // optional
+}
+```
 
-### `npm run eject`
+A new card appears automatically. If the array is empty, an "Engagements
+coming soon" placeholder is shown instead.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+> ⚠️ Entries with `demo: true` are **sample content** — demo engagements,
+> stats and testimonials. Replace them with real information before publishing.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Contact form
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The form in `src/components/Contact.jsx` builds a `mailto:` link, so it works
+without a backend. For a real form service (Formspree, Netlify Forms, etc.),
+replace the `handleSubmit` function.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Structure
 
-## Learn More
+```
+src/
+├── App.js                 # Page composition
+├── App.css                # All styles + responsive rules
+├── index.css              # Global resets, fonts, scrollbar
+├── data/siteData.js       # ← all editable content
+├── components/
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   ├── About.jsx
+│   ├── Strengths.jsx      # communication, ownership, problem solving, etc.
+│   ├── Services.jsx
+│   ├── Work.jsx           # engagements / case studies
+│   ├── Skills.jsx
+│   ├── Process.jsx
+│   ├── Testimonials.jsx
+│   ├── Contact.jsx
+│   ├── Footer.jsx
+│   ├── SectionHeading.jsx
+│   └── Icon.jsx           # inline SVG icon set
+└── hooks/
+    ├── useReveal.js       # scroll-reveal animation
+    └── useTyping.js       # hero typing effect
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Notes
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Fonts (Inter, Space Grotesk, JetBrains Mono) load from Google Fonts in
+  `public/index.html`. The site falls back to system fonts if offline.
+- Animations respect `prefers-reduced-motion`.
+- Update `public/index.html` meta tags and `public/manifest.json` when your
+  branding is final.
+- The footer includes the proprietor details from the original site
+  (Mohan Dev, VPO Miani, Ward No. 2, Hoshiarpur, Punjab 144202).
