@@ -8,10 +8,6 @@ export default function Hero() {
 
   return (
     <section className="hero" id="top">
-      <div className="hero__glow hero__glow--one" aria-hidden="true" />
-      <div className="hero__glow hero__glow--two" aria-hidden="true" />
-      <div className="hero__grid" aria-hidden="true" />
-
       <div className="container hero__inner">
         <div className="hero__content">
           <div className="availability reveal">
@@ -37,13 +33,18 @@ export default function Hero() {
           <p className="hero__summary reveal">{company.summary}</p>
 
           <div className="hero__actions reveal">
-            <a href="#work" className="btn btn--gradient">
-              Explore our work <Icon name="arrowRight" size={18} />
+            <a href="#contact" className="btn btn--gradient">
+              Start a project <Icon name="arrowRight" size={18} />
             </a>
-            <a href="#contact" className="btn btn--outline">
-              Start a project <Icon name="arrowUpRight" size={17} />
+            <a href="#process" className="btn btn--outline">
+              See how we work <Icon name="arrowUpRight" size={17} />
             </a>
           </div>
+
+          <p className="hero__beginner reveal">
+            New to websites and not sure where to begin?{' '}
+            <a href="#start">Start here — no jargon, no pressure.</a>
+          </p>
 
           <div className="hero__meta reveal">
             <span className="hero__location">
@@ -68,53 +69,38 @@ export default function Hero() {
         </div>
 
         <div className="hero__visual reveal" aria-hidden="true">
-          <div className="hero__visual-orbit" />
-          <div className="hero__avatar">
-            <span>{company.initials}</span>
-            <div className="hero__avatar-ring" />
-          </div>
-
-          <div className="code-card">
-            <div className="code-card__bar">
-              <span className="code-card__dots">
-                <i /> <i /> <i />
-              </span>
-              <span className="code-card__file">about-dev-consultants.js</span>
-              <Icon name="terminal" size={14} />
+          <div className="glance-card">
+            <div className="glance-card__crest">{company.initials}</div>
+            <p className="glance-card__kicker">{company.name}</p>
+            <p className="glance-card__title">At a glance</p>
+            <div className="glance-card__rule" />
+            <ul className="glance-card__list">
+              <li>
+                <span>What we do</span>
+                <strong>Websites &amp; web apps</strong>
+              </li>
+              <li>
+                <span>Who we help</span>
+                <strong>Startups &amp; small businesses</strong>
+              </li>
+              <li>
+                <span>How we talk</span>
+                <strong>Plain English, no jargon</strong>
+              </li>
+              <li>
+                <span>What you get</span>
+                <strong>A clear plan &amp; quote</strong>
+              </li>
+            </ul>
+            <div className="glance-card__foot">
+              <span>Est. Hoshiarpur, Punjab</span>
+              <span className="glance-card__stamp">Open to projects</span>
             </div>
-            <div className="code-card__body">
-              <div className="code-line"><span className="tk-key">const</span> <span className="tk-var">devConsultants</span> = {'{'}</div>
-              <div className="code-line code-line--indent">
-                <span className="tk-prop">role</span>: <span className="tk-str">'Technology Consultancy'</span>,
-              </div>
-              <div className="code-line code-line--indent">
-                <span className="tk-prop">focus</span>: <span className="tk-str">'Web &amp; Product'</span>,
-              </div>
-              <div className="code-line code-line--indent">
-                <span className="tk-prop">founder</span>: <span className="tk-str">'Mohan Dev'</span>,
-              </div>
-              <div className="code-line code-line--indent">
-                <span className="tk-prop">available</span>: <span className="tk-bool">true</span>,
-              </div>
-              <div className="code-line">{'}'};</div>
-              <div className="code-line code-line--gap">
-                <span className="tk-comment">{'// Let’s build something great ✨'}</span>
-              </div>
-            </div>
-          </div>
-
-          <div className="float-badge float-badge--top">
-            <span className="float-badge__icon"><Icon name="zap" size={16} /></span>
-            Fast delivery
-          </div>
-          <div className="float-badge float-badge--bottom">
-            <span className="float-badge__icon float-badge__icon--green"><Icon name="check" size={16} /></span>
-            Detail obsessed
           </div>
         </div>
       </div>
 
-      <a href="#about" className="scroll-hint" aria-label="Scroll to about section">
+      <a href="#start" className="scroll-hint" aria-label="Scroll to the start here section">
         <span>Scroll to explore</span>
         <Icon name="chevronDown" size={18} />
       </a>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#211c15" />
+  <rect x="5" y="5" width="54" height="54" rx="7.5" fill="none" stroke="#f4eee2" stroke-opacity="0.38" stroke-width="1" />
+  <text
+    x="32"
+    y="44"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="36"
+    font-weight="700"
+    letter-spacing="-1"
+    fill="#f4eee2"
+  >DC</text>
+</svg>

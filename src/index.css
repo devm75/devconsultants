@@ -4,41 +4,41 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: 84px;
 }
 
 body {
   margin: 0;
-  background: #080b14;
-  color: #f3f6fc;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
-    'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  background: #f4eee2;
+  color: #211c15;
+  font-family: 'Lora', Georgia, 'Times New Roman', 'Times', serif;
+  font-size: 16px;
+  line-height: 1.75;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 ::selection {
-  background: rgba(167, 139, 250, 0.35);
-  color: #fff;
+  background: #3a3226;
+  color: #f4eee2;
 }
 
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 11px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #080b14;
+  background: #ece4d3;
+  border-left: 1px solid #d9cfbb;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2a3350;
-  border-radius: 10px;
-  border: 2px solid #080b14;
+  background: #3a3226;
+  border: 2px solid #ece4d3;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #3d4a70;
+  background: #211c15;
 }
 
 code {

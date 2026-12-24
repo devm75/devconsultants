@@ -61,6 +61,106 @@ export const about = {
 };
 
 /**
+ * A gentle on-ramp for visitors who are new to websites and technology.
+ * Rendered by src/components/StartHere.jsx right after the hero.
+ */
+export const startHere = {
+  eyebrow: 'Start here / New to all this?',
+  titleStart: 'New to websites?',
+  titleAccent: 'Start with three simple steps.',
+  lead: 'You don’t need a technical background, a finished plan or the right words. Tell us what you’re trying to do in your own words — we’ll ask a few friendly questions and explain everything in plain English along the way.',
+  steps: [
+    {
+      number: '1',
+      icon: 'message',
+      title: 'Tell us the problem',
+      description:
+        'Describe what you want in everyday language. A rough idea, a goal, or even a “I think I need a website” is a perfectly good start. No technical terms needed.',
+    },
+    {
+      number: '2',
+      icon: 'layers',
+      title: 'Get a plain-English plan',
+      description:
+        'We explain what we recommend, how it works, how long it will take and what it will cost — in writing, before any code is written.',
+    },
+    {
+      number: '3',
+      icon: 'zap',
+      title: 'Watch it go live',
+      description:
+        'We build it, test it and put it online, then show you how to look after it. You can ask as many questions as you like at every step.',
+    },
+  ],
+  reassurance: [
+    'No jargon — ever',
+    'A clear plan and price before we start',
+    'There’s no such thing as a silly question',
+  ],
+  ctaLabel: 'Ask a question — no obligation',
+  ctaNote: 'A short, friendly reply in plain English. No sales pitch.',
+};
+
+/**
+ * FAQ for first-time clients. Shown as a native <details> accordion in
+ * src/components/Faq.jsx. Add or remove items freely.
+ */
+export const faqs = [
+  {
+    q: 'I don’t know exactly what I want yet. Can you still help?',
+    a: 'Absolutely. Most projects start as a rough idea or a problem that needs solving. We’ll talk it through, suggest a few sensible options and help you choose — you don’t need a finished brief to get in touch.',
+  },
+  {
+    q: 'I’m not technical. Will I understand what’s going on?',
+    a: 'Yes — that’s the whole point. We explain things in plain English, avoid jargon and keep you updated at each stage. If anything is unclear, just ask; questions are always welcome.',
+  },
+  {
+    q: 'How long does a project take?',
+    a: 'It depends on the size. A simple website or landing page might take one to two weeks; a larger web application can take several weeks to a few months. You’ll get a realistic timeline before we begin, and regular progress updates along the way.',
+  },
+  {
+    q: 'How much will it cost?',
+    a: 'Every project is different, so we don’t use one-size-fits-all prices. After a short conversation we give you a clear written estimate — what’s included, how long it will take and what it costs. No surprises or hidden fees.',
+  },
+  {
+    q: 'What do I need before we start?',
+    a: 'Just an idea of what you’re trying to achieve. We can help you sort out everything else — a domain name, hosting, email addresses and the content for your pages. If you already have some of these, even better.',
+  },
+  {
+    q: 'What happens after the site goes live?',
+    a: 'We test everything, hand over the finished work and show you how to make simple updates yourself. Ongoing support is available if you’d like us to look after it, and we’re still happy to answer questions after launch.',
+  },
+];
+
+/** Plain-English definitions for common web words. Rendered beside the FAQ. */
+export const glossary = [
+  {
+    term: 'Domain',
+    meaning: 'Your website’s address — the part people type in, like example.com.',
+  },
+  {
+    term: 'Hosting',
+    meaning: 'The service that keeps your website online and reachable, day and night.',
+  },
+  {
+    term: 'Landing page',
+    meaning: 'A single, focused page designed to turn visitors into customers or enquiries.',
+  },
+  {
+    term: 'CMS',
+    meaning: 'A simple editing panel that lets you change your own text and images without touching code.',
+  },
+  {
+    term: 'Responsive',
+    meaning: 'A website that automatically fits phones, tablets and computers.',
+  },
+  {
+    term: 'SEO',
+    meaning: 'Small improvements that help search engines like Google understand and rank your site.',
+  },
+];
+
+/**
  * Why clients choose us. Edit these to match how you want the consultancy
  * to be positioned — they appear in their own section after About.
  */

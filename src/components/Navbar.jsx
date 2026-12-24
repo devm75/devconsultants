@@ -3,10 +3,11 @@ import Icon from './Icon';
 import { company } from '../data/siteData';
 
 const links = [
-  { label: 'About', href: '#about' },
+  { label: 'Start here', href: '#start' },
   { label: 'Services', href: '#services' },
   { label: 'Work', href: '#work' },
-  { label: 'Skills', href: '#skills' },
+  { label: 'Process', href: '#process' },
+  { label: 'FAQ', href: '#faq' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -30,6 +31,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const sections = document.querySelectorAll('section[id]');
+    if (!('IntersectionObserver' in window)) return undefined;
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {

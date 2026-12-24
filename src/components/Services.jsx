@@ -12,7 +12,7 @@ export default function Services() {
           eyebrow="03 / What we do"
           title="Services built around"
           accent="your ideas."
-          description="Flexible, end-to-end help — pick exactly what you need, or let me handle the whole thing."
+          description="Flexible, end-to-end help — pick exactly what you need, or let us handle the whole thing."
         />
 
         <div className="services__grid">

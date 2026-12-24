@@ -3,10 +3,12 @@ import Icon from './Icon';
 import { company } from '../data/siteData';
 
 const nav = [
+  { label: 'Start here', href: '#start' },
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
   { label: 'Work', href: '#work' },
-  { label: 'Skills', href: '#skills' },
+  { label: 'Process', href: '#process' },
+  { label: 'FAQ', href: '#faq' },
   { label: 'Contact', href: '#contact' },
 ];
 

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import './App.css';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import StartHere from './components/StartHere';
 import About from './components/About';
 import Strengths from './components/Strengths';
 import Services from './components/Services';
@@ -9,6 +10,7 @@ import Work from './components/Work';
 import Skills from './components/Skills';
 import Process from './components/Process';
 import Testimonials from './components/Testimonials';
+import Faq from './components/Faq';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Icon from './components/Icon';
@@ -27,9 +29,13 @@ function App() {
 
   return (
     <div className="App">
+      <a href="#main-content" className="skip-link">
+        Skip to content
+      </a>
       <Navbar />
-      <main>
+      <main id="main-content">
         <Hero />
+        <StartHere />
         <About />
         <Strengths />
         <Services />
@@ -37,6 +43,7 @@ function App() {
         <Skills />
         <Process />
         <Testimonials />
+        <Faq />
         <Contact />
       </main>
       <Footer />
